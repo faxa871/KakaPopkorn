@@ -1,0 +1,40 @@
+﻿
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KakaPopkorn 🍿</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🍿 KakaPopkorn</div>
+        <div class="subtitle">AMERICAN POPCORN</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Popkornning<br>haqiqiy ta'mi!</h1>
+            <p>Sevimli popkornlaringizni tanlang.</p>
+            <div class="hero-icon">🍿</div>
+        </section>
+
+        <h2>Bizning mahsulotlar</h2>
+
+        <section class="products" id="products">
+        </section>
+
+        <section class="cart">
+            <h2>🛒 Savatingiz</h2>
+            <div id="cart-items">Hozircha savat bo‘sh</div>
+            <h3>Jami: <span id="total">0</span> so'm</h3>
+            <button onclick="checkout()">Buyurtma berish</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
